@@ -1,0 +1,116 @@
+# See https://help.github.com/en/articles/ignoring-files-in-your-repository-for-git-and-github
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime data
+pids
+*.local
+*.pid.lock
+
+# Runtime data
+pids
+*.local
+*.pid.lock
+
+# Dependency directories
+# These may be ignored if you prefer your local dependencies to be preserved
+node_modules/
+
+# Output of 'npm pack'
+*.tgz
+
+# dotenv environment variables file
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Coverage directory used by tools like istanbul
+coverage
+
+# nyc report file
+.nyc_output
+
+# Temporary sqlite files from react-native debugging
+*.sqlite3
+*.sqlite3-journal
+
+# Output of 'yarn clean' (generates this file)
+yarn-clean.tgz
+
+# Verbose JSBuild profiles (used for generating source maps)
+jsbuild.mappings
+jsbuild.sourceMap
+
+# React Native specific
+# Generated files
+generated/
+node_modules/react/dist/React profiling bundle.*
+node_modules/react/cjs/react-dev.js
+node_modules/react/cjs/react.js
+node_modules/react/cjs/react-native-dev.js
+node_modules/react/cjs/react-native.js
+node_modules/@react-native-community/cli-platform-android/build/commands/runAndroid/index.js
+node_modules/@react-native-community/cli-platform-ios/build/commands/runIOS/index.js
+node_modules/jest/util/createMockFromModule.js
+
+# BUCK config file (https://docs.buck.build/configuration/file.html)
+.buckconfig
+
+# MST config file (https://github.com/rishabhsai/mst#configuration)
+.mstconfig
+
+# Solitaire config file (https://github.com/jhanstefan/solitaire#configuration)
+.solitairerc
+
+# Local Solitaire config file (https://github.com/jhanstefan/solitaire#configuration)
+.solitairerc.local
+
+# Package Files #
+*.zip
+*.tgz
+*.tar.gz
+*.tar.bz2
+*.rar
+
+# OSX metadata files (Hidden file)
+__MACOSX
+*.DS_Store
+
+# npm
+.npmrc
+package-lock.json
+yarn.lock
+yarn-integrity
+
+# Bower configuration files containing `paths` and other config values for Bower.
+bower.json
+
+# pnpm
+.shrinkwrap.yaml
+
+# next.js
+.next
+
+# vercel
+.vercel
+
+# sveltekit
+.svelte-kit
+
+# dotenv environment variables files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
