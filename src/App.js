@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { faker } from "@faker-js/faker";
 import "./styles.css";
+import withToggles from "./HOC";
 
 const products = Array.from({ length: 20 }, () => {
   return {
@@ -74,7 +75,7 @@ function List({ title, items, render }) {
   );
 }
 
-// LATER: Let's say we got this component from a 3rd-party library, and can't change it. But we still want to add the 2 toggle functionalities to it
+// LATER: Let's say we got this component from a 3rd-party library, and can't change it. But we still want to add the 2 toggle functionalities to it -- one way to do it is to wrap it in a HOC
 function ProductList({ title, items }) {
   return (
     <ul className="list">
@@ -85,19 +86,24 @@ function ProductList({ title, items }) {
   );
 }
 
+const ProductListWithToggles = withToggles(ProductList);
+
 export default function App() {
   return (
     <div>
       <h1>Render Props Demo</h1>
 
       <div className="col-2">
-        <List
+        <ProductListWithToggles title="Products" items={products} />
+
+        {/* <List
           title="Products"
           items={products}
           render={(product) => (
             <ProductItem key={product.productName} product={product} />
           )}
         />
+
         <List
           title="Companies"
           items={companies}
@@ -108,7 +114,7 @@ export default function App() {
               defaultVisibility={false}
             />
           )}
-        />
+        /> */}
       </div>
     </div>
   );
